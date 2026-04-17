@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXELFLAIR - Modern Web Experiences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#hero-wrapper" class="logo">PIXELFLAIR</a>
+        <div class="nav-links">
+            <a href="#about-section">About</a>
+            <a href="#order-section">Order</a>
+            <a href="#contact-section">Contact</a>
+            <a href="#terms-section">Terms</a>
+        </div>
+    </nav>
+
+    <!-- 1. Scroll Controlled Canvas Hero -->
+    <div id="hero-wrapper">
+        <div class="hero-sticky">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-overlay">
+                <h1>PIXELFLAIR</h1>
+                <p>Modern Web Experiences</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. About Section -->
+    <div id="about-section" class="about-page">
+        <div class="glass-card">
+            <h2>About Us</h2>
+            <p>Welcome to <strong>PIXELFLAIR</strong> — a new generation digital studio where creativity meets precision, and ideas transform into powerful web experiences.</p>
+            <p>Founded on <strong>10 April 2026</strong> by <strong>Virata Acharya</strong>, a 15-year-old website developer driven by curiosity and ambition, PIXELFLAIR is not just a service—it's the beginning of a bold journey into the future of web design and development.</p>
+
+            <hr>
+
+            <h2>Our Beginning</h2>
+            <p>Every great story starts with a single step—and ours begins today.</p>
+            <p>PIXELFLAIR was born from a deep passion for building visually striking and highly functional websites. What started as learning, experimenting, and exploring quickly evolved into a focused mission: to create websites that don’t just exist—but stand out.</p>
+            <p>In a world where most websites look the same, PIXELFLAIR is built to be different.</p>
+            
+            <hr>
+
+            <h2>What We Do</h2>
+            <ul>
+                <li>Clean and minimal design</li>
+                <li>High-speed performance</li>
+                <li>Smooth animations</li>
+                <li>User-focused layout</li>
+                <li>Scalable architecture</li>
+            </ul>
+
+            <hr>
+
+            <h2>Our Approach</h2>
+            <ul>
+                <li>Simplicity over clutter</li>
+                <li>Performance over complexity</li>
+                <li>Design with purpose</li>
+            </ul>
+
+            <hr>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-weight: 500; font-size: 1.2rem; color: #111;">A Personal Note</p>
+                <p>Built and led by <strong>Virata Acharya</strong><br>Website Developer</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Order Section -->
+    <div id="order-section" class="container pt-150 min-h-screen" style="padding-bottom: 100px;">
+        <h1 class="section-title">Select Your Plan</h1>
+        
+        <div class="pricing-grid">
+            
+            <!-- Standard -->
+            <div class="price-card">
+                <h3>Standard</h3>
+                <div class="price">₹2,199</div>
+                <p style="color: var(--soft-gray); font-size: 0.95rem; line-height: 1.8; margin-bottom: 20px;">
+                    Essential clean design<br>
+                    Responsive layout<br>
+                    Fast load times
+                </p>
+                <hr style="border: 0; background: #eee; height: 1px; margin-bottom: 20px;">
+                
+                <form class="order-form">
+                    <input type="hidden" name="plan" value="Standard">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                    <select name="type" required>
+                        <option value="">Select Order Type</option>
+                        <option value="Portfolio">Portfolio</option>
+                        <option value="Business">Business</option>
+                        <option value="E-commerce">E-commerce</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <textarea name="desc" placeholder="Project Description" rows="3" required></textarea>
+                    <button type="submit" class="btn-submit">Order Now</button>
+                </form>
+            </div>
+
+            <!-- Standard Pro -->
+            <div class="price-card pro">
+                <div class="pro-badge">Most Popular</div>
+                <h3>Standard Pro</h3>
+                <div class="price">₹3,599</div>
+                <p style="color: var(--soft-gray); font-size: 0.95rem; line-height: 1.8; margin-bottom: 20px;">
+                    Everything in Standard<br>
+                    3D Design Option<br>
+                    Advanced Interactions
+                </p>
+                <hr style="border: 0; background: #eee; height: 1px; margin-bottom: 20px;">
+                
+                <form class="order-form">
+                    <input type="hidden" name="plan" value="Standard Pro">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                    <select name="type" required>
+                        <option value="">Select Order Type</option>
+                        <option value="Portfolio">Portfolio</option>
+                        <option value="Business">Business</option>
+                        <option value="E-commerce">E-commerce</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <select name="3d_pref" required>
+                        <option value="">3D Design Preference...</option>
+                        <option value="No 3D">No 3D</option>
+                        <option value="Basic Elements">Basic Elements</option>
+                        <option value="Advanced 3D">Advanced 3D Effects</option>
+                    </select>
+                    <textarea name="desc" placeholder="Project Description" rows="2" required></textarea>
+                    <button type="submit" class="btn-submit">Order Now</button>
+                </form>
+            </div>
+
+            <!-- Premium -->
+            <div class="price-card">
+                <h3>Premium</h3>
+                <div class="price">₹5,000</div>
+                <p style="color: var(--soft-gray); font-size: 0.95rem; line-height: 1.8; margin-bottom: 20px;">
+                    Everything in Pro<br>
+                    Domain Name<br>
+                    Color Preferences
+                </p>
+                <hr style="border: 0; background: #eee; height: 1px; margin-bottom: 20px;">
+                
+                <form class="order-form">
+                    <input type="hidden" name="plan" value="Premium">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                    <input type="text" name="domain" placeholder="Domain Name Idea">
+                    <input type="text" name="color" placeholder="Color Preferences">
+                    <select name="type" required>
+                        <option value="">Select Order Type</option>
+                        <option value="Portfolio">Portfolio</option>
+                        <option value="Business">Business</option>
+                        <option value="E-commerce">E-commerce</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <textarea name="desc" placeholder="Project Description" rows="2" required></textarea>
+                    <button type="submit" class="btn-submit">Order Now</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 4. Contact Section -->
+    <div id="contact-section" class="container pt-150 min-h-screen">
+        <h1 class="section-title">Get In Touch</h1>
+        
+        <div class="contact-links">
+            <a href="tel:9879864754" class="contact-btn">
+                <span>📞</span>
+                9879864754
+            </a>
+            
+            <a href="https://www.instagram.com/pixelflair.webpage/" target="_blank" class="contact-btn">
+                <span>📸</span>
+                @pixelflair.webpage
+            </a>
+            
+            <a href="mailto:pixelflair.webpage@gmail.com" class="contact-btn">
+                <span>✉️</span>
+                pixelflair.webpage@gmail.com
+            </a>
+        </div>
+    </div>
+
+    <!-- 5. Terms Section -->
+    <div id="terms-section" class="about-page" style="padding-top: 150px; align-items: flex-start; margin-bottom: 150px;">
+        <div class="glass-card" style="width: 100%;">
+            <h2 style="margin-top: 0;">Terms & Conditions</h2>
+            <p style="color: var(--accent-gold); font-weight: 600;">Last Updated: 10/04/2026</p>
+            <p>Welcome to our website. By accessing or using our services, you agree to the following Terms & Conditions. Please read them carefully before placing an order.</p>
+
+            <hr>
+
+            <h3 style="margin: 20px 0 10px;">1. Services Overview</h3>
+            <p>We provide website design and development services based on the selected plan (Standard, Standard Pro, or Premium). Each plan includes specific features and deliverables as described on the order page.</p>
+
+            <h3 style="margin: 20px 0 10px;">2. Order Confirmation & Process</h3>
+            <ul>
+                <li>An order is considered confirmed once the client submits the required details and agrees to proceed.</li>
+                <li>Communication will be conducted primarily via WhatsApp and Email.</li>
+                <li>Clients must provide accurate and complete information to avoid delays.</li>
+            </ul>
+
+            <h3 style="margin: 20px 0 10px;">3. Project Timeline</h3>
+            <ul>
+                <li>The standard delivery time is <strong>2 to 5 working days</strong> depending on complexity.</li>
+                <li>Delays may occur if required content or feedback is not provided on time.</li>
+            </ul>
+
+            <h3 style="margin: 20px 0 10px;">4. Revisions & Final Approval</h3>
+            <ul>
+                <li>A preview version will be shared before final delivery.</li>
+                <li>Once approved, the project is considered completed.</li>
+                <li>No full rebuilds after final approval.</li>
+            </ul>
+
+            <h3 style="margin: 20px 0 10px;">5. Refund Policy</h3>
+            <ul>
+                <li><strong>No refunds will be issued</strong> once the full website has been delivered or approved.</li>
+                <li>All payments are final after completion due to the digital nature of the service.</li>
+            </ul>
+
+            <p style="margin-top: 40px; text-align: center; font-style: italic;">By placing an order, you acknowledge that you have read, understood, and agreed to these Terms & Conditions.</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
